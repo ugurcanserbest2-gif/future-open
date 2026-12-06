@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "kind": "RESEARCH_SNAPSHOT",
+  "published_at": "2026-12-06T08:41:51Z",
+  "source": "EIA official daily spot price observations; initial source-verified seed",
+  "production_scores": false,
+  "responses": {
+    "BRENT": {
+      "source_url": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
+      "fetched_at": "2026-12-06T08:41:51Z",
+      "unit": "USD/barrel",
+      "payload": {
+        "data": [
+          {
+            "date": "2026-11-23",
+            "value": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "value": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "value": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "value": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "value": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "value": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "value": 98.28
+          }
+        ]
+      }
+    },
+    "NATGAS_US": {
+      "source_url": "https://www.eia.gov/dnav/ng/hist/RNGWHHDD.htm",
+      "fetched_at": "2026-12-06T08:41:51Z",
+      "unit": "USD/MMBtu",
+      "payload": {
+        "data": [
+          {
+            "date": "2026-11-23",
+            "value": 3.28
+          },
+          {
+            "date": "2026-11-24",
+            "value": 3.3
+          },
+          {
+            "date": "2026-11-25",
+            "value": 3.29
+          },
+          {
+            "date": "2026-11-27",
+            "value": 3.29
+          },
+          {
+            "date": "2026-11-30",
+            "value": 3.1
+          },
+          {
+            "date": "2026-12-01",
+            "value": 3.14
+          }
+        ]
+      }
+    }
+  },
+  "research": []
+}
