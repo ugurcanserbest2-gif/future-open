@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "symbol": "SILVER",
+    "updated_at": "2026-12-07",
+    "note": {
+      "as_of": "2025-12-31",
+      "headline": "Gümüş madenciliğinde %74 yan/ortak ürün payı (USGS 2025 tahmini)",
+      "facts": {
+        "2025 üretim kaynakları · USGS tahmini": "Kurşun-çinko %29; bakır %28; birincil gümüş %26; altın %16; diğer %1.",
+        "2025 yan/ortak ürün payı · hesap": "%74 = %100 − %26 birincil gümüş payı.",
+        "2025 maden kapasite kullanımı · USGS tahmini": "%87.",
+        "2025 kapasite dağılımı · USGS tahmini": "Meksika %20,7; Çin %12,4; Peru %12,4."
+      },
+      "thesis": "Elektronik, elektrik şebekesi ve PV talebi artsa bile gümüş arzının önemli bölümü diğer metal madenlerinin yatırım döngüsüne bağlıdır; arzın gümüş fiyatına tepkisi sınırlı olabilir.",
+      "risk": "Karşı tez: Bakır ve kurşun-çinko yatırımları, geri dönüşüm ve ikame arz-talep dengesini değiştirebilir. USGS 2025–2030 maden kapasitesi için yaklaşık %4 artış öngörüyor (tahmin, gerçekleşmiş üretim değil). Güncel stok, vadeli eğri, reel değer ve onaylı trend girdileri eksik; yatırım puanı hesaplanmadı.",
+      "sources": [
+        {
+          "name": "USGS · World Minerals Outlook, SIR 2026–5081, s. 12–14",
+          "url": "https://pubs.usgs.gov/sir/2026/5081/sir20265081.pdf",
+          "date": "2026-11-10"
+        }
+      ]
+    }
+  }
+]
