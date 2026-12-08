@@ -21,5 +21,29 @@
         }
       ]
     }
+  },
+  {
+    "symbol": "RELX",
+    "updated_at": "2026-12-08",
+    "note": {
+      "as_of": "2026-06-30",
+      "headline": "Legal: %84 abonelik geliri, organik kâr büyümesi %13",
+      "facts": {
+        "Legal · 2026 ilk yarı geliri": "959 milyon GBP",
+        "Legal · 2026 ilk yarı abonelik payı": "%84 (işlem bazlı %16)",
+        "Legal · 2026 ilk yarı organik gelir büyümesi": "%10 (şirketin underlying ölçümü)",
+        "Legal · 2026 ilk yarı organik düzeltilmiş faaliyet kârı büyümesi": "%13 (şirketin underlying ölçümü)",
+        "2025 sonu ABD örnekli içerik havuzu · şirket açıklaması": "200 milyardan fazla belge/kayıt, 50 binden fazla kaynak; 2025'te hacim +%29."
+      },
+      "thesis": "Abonelik odaklı hukuk analitiği ve büyük, işlenmiş içerik tabanı, yapay zekâ destekli araçlarda müşterinin değiştirme maliyetini ve tekrarlanan gelir potansiyelini artırabilir. Segmentin kârı gelirden hızlı büyüyor; bunlar moat kanıtı adayı, kesin üstünlük değil.",
+      "risk": "Rekabetçi yapay zekâ araçları, veri lisansları ve düzenlemeler fiyatlama gücünü zorlayabilir. Abonelik payı müşteri tutma oranı değildir; belge sayısı kalite/özel mülkiyet kanıtı değildir. Güncel izinli fiyat/çarpan doğrulanmadı, değerleme ve üretim puanı hesaplanmadı.",
+      "sources": [
+        {
+          "name": "RELX · Investor presentation, Aralık 2026, s. 54–55 ve 60",
+          "url": "https://www.relx.com/~/media/Files/R/RELX-Group/documents/investors/relx-overview-december-2026.pdf",
+          "date": "2026-12-04"
+        }
+      ]
+    }
   }
 ]
