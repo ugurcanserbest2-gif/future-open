@@ -45,5 +45,28 @@
         }
       ]
     }
+  },
+  {
+    "symbol": "GOLD",
+    "updated_at": "2026-12-09",
+    "note": {
+      "as_of": "2026-11-30",
+      "headline": "Çin'in resmi altın rezervi Kasım'da 640 bin ons arttı",
+      "facts": {
+        "Ekim 2026 sonu Çin resmi altın rezervi": "78,30 milyon troy ons",
+        "Kasım 2026 sonu Çin resmi altın rezervi": "78,94 milyon troy ons",
+        "Aylık miktar değişimi · hesap": "+640.000 troy ons (yaklaşık +19,91 metrik ton; +%0,82)",
+        "Rezervin dolar karşılığı · Ekim → Kasım": "306,411 → 288,398 milyar USD; miktar artarken bilanço değeri −%5,88 (hesap)."
+      },
+      "thesis": "Resmi rezerv miktarındaki artış, parasal çeşitlendirme talebini destekleyen somut bir gözlem. USD değerindeki düşüş fiziksel miktarın azaldığı anlamına gelmez.",
+      "risk": "Tek ülkenin rezerv miktarı küresel net merkez bankası alımı veya gelecekteki altın fiyatı değildir. Reel faiz, dolar ve özel yatırımcı talebi ters yönde etkileyebilir. Piyasa fiziksel stok, carry, onaylı trend ve reel değer girdileri eksik; puan hesaplanmadı.",
+      "sources": [
+        {
+          "name": "Çin SAFE · Official Reserve Assets (2026), Kasım tablosu",
+          "url": "https://www.safe.gov.cn/en/file/file/20261207/98745280e8cf40f4a831a96e7230f13b.pdf",
+          "date": "2026-12-07"
+        }
+      ]
+    }
   }
 ]
