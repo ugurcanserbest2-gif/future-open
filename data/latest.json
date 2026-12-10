@@ -1,20 +1,16 @@
 {
   "schema": 1,
   "kind": "RESEARCH_SNAPSHOT",
-  "published_at": "2026-12-09T19:12:14Z",
+  "published_at": "2026-12-10T05:50:46Z",
   "source": "Official EIA observations and primary-source research",
   "production_scores": false,
   "responses": {
     "BRENT": {
       "source_url": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
-      "fetched_at": "2026-12-09T19:12:14Z",
+      "fetched_at": "2026-12-10T05:50:46Z",
       "unit": "USD/barrel",
       "payload": {
         "data": [
-          {
-            "date": "2026-06-12",
-            "value": 88.64
-          },
           {
             "date": "2026-06-15",
             "value": 84.36
@@ -524,14 +520,10 @@
     },
     "NATGAS_US": {
       "source_url": "https://www.eia.gov/dnav/ng/hist/RNGWHHDD.htm",
-      "fetched_at": "2026-12-09T19:12:14Z",
+      "fetched_at": "2026-12-10T05:50:46Z",
       "unit": "USD/MMBtu",
       "payload": {
         "data": [
-          {
-            "date": "2026-06-12",
-            "value": 3.06
-          },
           {
             "date": "2026-06-15",
             "value": 3.06
@@ -1095,6 +1087,33 @@
             "name": "Çin SAFE · Official Reserve Assets (2026), Kasım tablosu",
             "url": "https://www.safe.gov.cn/en/file/file/20261207/98745280e8cf40f4a831a96e7230f13b.pdf",
             "date": "2026-12-07"
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "JPM",
+      "updated_at": "2026-12-10",
+      "note": {
+        "as_of": "2026-09-30",
+        "headline": "Mevduat ölçeği: 650 binden fazla net yeni vadesiz hesap",
+        "facts": {
+          "3Ç 2026 net gelir (reported revenue)": "50,172 milyar USD; yıllık +%8",
+          "3Ç 2026 net kâr": "15,3 milyar USD; yıllık +%6",
+          "3Ç 2026 maddi özkaynak kârlılığı (ROTCE)": "%20 (şirketin non-GAAP ölçütü)",
+          "Ortalama mevduat büyümesi": "Yıllık +%8; çeyreklik +%2",
+          "Perakende müşteri kazanımı": "650 binden fazla net yeni vadesiz hesap; şirket açıklamasına göre ABD perakende mevduat sıralamasında art arda altıncı yıl birinci.",
+          "Standart CET1 sermaye oranı": "%13,9 (şirketin dönem tahmini)",
+          "Maddi defter değeri/hisse": "112,64 USD; yıllık +%7 (non-GAAP)",
+          "Kredi zararı karşılığı": "2,7 milyar USD; net kredi silme 2,2 milyar USD."
+        },
+        "thesis": "Yeni hesap kazanımı, mevduat tabanının büyümesi ve yüksek maddi özkaynak kârlılığı, ölçek ve müşteri ilişkilerinin olası rekabet avantajını destekliyor. Hesap sayısı tek başına düşük finansman maliyeti veya müşteri sadakati kanıtı değildir.",
+        "risk": "Faiz döngüsü ve mevduat maliyetleri, kredi zararları, regülasyon ve sermaye gereksinimleri kârlılığı baskılayabilir. İzinli güncel hisse fiyatı doğrulanmadı; P/TBV, adil değer, güvenlik marjı ve üretim puanı hesaplanmadı.",
+        "sources": [
+          {
+            "name": "JPMorganChase · 3Q26 Earnings Press Release, s. 1–2",
+            "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf",
+            "date": "2026-10-13"
           }
         ]
       }
