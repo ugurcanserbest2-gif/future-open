@@ -95,5 +95,29 @@
         }
       ]
     }
+  },
+  {
+    "symbol": "NATGAS_US",
+    "updated_at": "2026-12-11",
+    "note": {
+      "as_of": "2026-12-04",
+      "headline": "ABD doğal gaz depoları haftalık 23 Bcf azaldı",
+      "facts": {
+        "Lower 48 yeraltı çalışma gazı · 27 Kasım": "3.834 Bcf (milyar fit³)",
+        "Lower 48 yeraltı çalışma gazı · 4 Aralık": "3.811 Bcf",
+        "Haftalık değişim · hesap": "−23 Bcf (−%0,60)",
+        "13 Kasım–4 Aralık değişimi · hesap": "−71 Bcf (3.882 → 3.811 Bcf; −%1,83)",
+        "Bölgesel haftalık değişim · hesap": "Midwest −19 Bcf; East −11 Bcf; South Central +12 Bcf."
+      },
+      "thesis": "Üç ardışık haftalık stok düşüşü, kış döneminde fiziksel dengenin sıkılaşabileceğine ilişkin gözlem. Henry Hub için stok tarafını araştırmayı destekler; tek başına fiyat yönü sinyali değildir.",
+      "risk": "Mevsimsel çekim beklenebilir; South Central stok artışı bölgesel ayrışmayı gösteriyor. Beş yıllık mevsimsel stok farkı, onaylı trend/carry/reel değer girdileri doğrulanmadı; normalleştirilmiş stok girdisi ve yatırım puanı hesaplanmadı.",
+      "sources": [
+        {
+          "name": "U.S. EIA · Weekly Working Gas in Underground Storage (10 Aralık 2026)",
+          "url": "https://www.eia.gov/dnav/ng/NG_STOR_WKLY_S1_W.htm",
+          "date": "2026-12-10"
+        }
+      ]
+    }
   }
 ]
