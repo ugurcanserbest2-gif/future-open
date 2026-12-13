@@ -1,20 +1,16 @@
 {
   "schema": 1,
   "kind": "RESEARCH_SNAPSHOT",
-  "published_at": "2026-12-11T05:10:04Z",
+  "published_at": "2026-12-13T20:08:43Z",
   "source": "Official EIA observations and primary-source research",
   "production_scores": false,
   "responses": {
     "BRENT": {
       "source_url": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
-      "fetched_at": "2026-12-10T05:50:46Z",
+      "fetched_at": "2026-12-13T20:08:43Z",
       "unit": "USD/barrel",
       "payload": {
         "data": [
-          {
-            "date": "2026-06-15",
-            "value": 84.36
-          },
           {
             "date": "2026-06-16",
             "value": 80.5
@@ -520,14 +516,10 @@
     },
     "NATGAS_US": {
       "source_url": "https://www.eia.gov/dnav/ng/hist/RNGWHHDD.htm",
-      "fetched_at": "2026-12-10T05:50:46Z",
+      "fetched_at": "2026-12-13T20:08:43Z",
       "unit": "USD/MMBtu",
       "payload": {
         "data": [
-          {
-            "date": "2026-06-15",
-            "value": 3.06
-          },
           {
             "date": "2026-06-16",
             "value": 3.1
