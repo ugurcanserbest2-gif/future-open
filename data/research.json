@@ -119,5 +119,31 @@
         }
       ]
     }
+  },
+  {
+    "symbol": "COPPER",
+    "updated_at": "2026-12-14",
+    "note": {
+      "as_of": "2026-10-31",
+      "headline": "Şili’nin ekim ayı bakır madeni üretimi 425.533 ton",
+      "facts": {
+        "Şili bakır madeni üretimi, Ekim 2026": "425.533 metrik ton saf bakır içeriği (tmf)",
+        "Şili metal madenciliği üretim endeksi, Ekim 2026": "Yıllık −%8,4. Bakır çıkarma ve işleme faaliyeti düşüşte etkili oldu."
+      },
+      "thesis": "INE verilerinden bağımsız yorum: düşük cevher tenörünün sürmesi Şili’nin kısa vadede bakır arzını artırmasını zorlaştırabilir.",
+      "risk": "Üretim verisi tek ülke ve tek aya ait. INE, metal madenciliğindeki gerilemenin bir bölümünü geçici bir duruşa bağlıyor. Özet ve yorum bize ait. INE kaynak verisi ve bu uyarlama CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "sources": [
+        {
+          "name": "INE Chile · Producción minera, Ekim 2026",
+          "url": "https://www.ine.gob.cl/estadisticas-por-tema/industria-energia-y-construccion/produccion-minera",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "INE Chile · Ekim 2026 Sanayi Üretim Endeksi, bülten 337",
+          "url": "https://www.ine.gob.cl/docs/default-source/indice-de-produccion-industrial/boletines/2026/bolet%C3%ADn-sectores-econ%C3%B3micos-%C3%ADndice-de-producci%C3%B3n-industrial-(ipi)-octubre-2026.pdf",
+          "date": "2026-11-30"
+        }
+      ]
+    }
   }
 ]
