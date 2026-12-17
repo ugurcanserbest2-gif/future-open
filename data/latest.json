@@ -1,20 +1,16 @@
 {
   "schema": 1,
   "kind": "RESEARCH_SNAPSHOT",
-  "published_at": "2026-12-16T01:25:30Z",
+  "published_at": "2026-12-17T11:49:28Z",
   "source": "Official EIA observations and primary-source research",
   "production_scores": false,
   "responses": {
     "BRENT": {
       "source_url": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
-      "fetched_at": "2026-12-16T01:25:30Z",
+      "fetched_at": "2026-12-17T11:49:28Z",
       "unit": "USD/barrel",
       "payload": {
         "data": [
-          {
-            "date": "2026-06-19",
-            "value": 80.46
-          },
           {
             "date": "2026-06-22",
             "value": 76.49
@@ -498,13 +494,33 @@
           {
             "date": "2026-12-08",
             "value": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "value": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "value": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "value": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "value": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "value": 83.33
           }
         ]
       }
     },
     "NATGAS_US": {
       "source_url": "https://www.eia.gov/dnav/ng/hist/RNGWHHDD.htm",
-      "fetched_at": "2026-12-16T01:25:30Z",
+      "fetched_at": "2026-12-17T11:49:28Z",
       "unit": "USD/MMBtu",
       "payload": {
         "data": [
@@ -983,6 +999,26 @@
           {
             "date": "2026-12-08",
             "value": 3.09
+          },
+          {
+            "date": "2026-12-09",
+            "value": 2.9
+          },
+          {
+            "date": "2026-12-10",
+            "value": 2.95
+          },
+          {
+            "date": "2026-12-11",
+            "value": 2.87
+          },
+          {
+            "date": "2026-12-14",
+            "value": 3.16
+          },
+          {
+            "date": "2026-12-15",
+            "value": 3.29
           }
         ]
       }
