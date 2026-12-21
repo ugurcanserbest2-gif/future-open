@@ -98,24 +98,28 @@
   },
   {
     "symbol": "NATGAS_US",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-21",
     "note": {
-      "as_of": "2026-12-04",
-      "headline": "ABD doğal gaz depoları haftalık 23 Bcf azaldı",
+      "as_of": "2026-12-11",
+      "headline": "ABD doğal gaz stokları haftalık 55 Bcf azaldı, beş yıllık ortalamanın %6,2 üzerinde",
       "facts": {
-        "Lower 48 yeraltı çalışma gazı · 27 Kasım": "3.834 Bcf (milyar fit³)",
-        "Lower 48 yeraltı çalışma gazı · 4 Aralık": "3.811 Bcf",
-        "Haftalık değişim · hesap": "−23 Bcf (−%0,60)",
-        "13 Kasım–4 Aralık değişimi · hesap": "−71 Bcf (3.882 → 3.811 Bcf; −%1,83)",
-        "Bölgesel haftalık değişim · hesap": "Midwest −19 Bcf; East −11 Bcf; South Central +12 Bcf."
+        "EIA tahmini · 48 bitişik eyalette çalışma gazı": "3.756 Bcf (milyar fit³)",
+        "4–11 Aralık net değişim": "−55 Bcf",
+        "Beş yıllık ortalama": "3.537 Bcf",
+        "Ortalamadan fark": "+219 Bcf (+%6,2)"
       },
-      "thesis": "Üç ardışık haftalık stok düşüşü, kış döneminde fiziksel dengenin sıkılaşabileceğine ilişkin gözlem. Henry Hub için stok tarafını araştırmayı destekler; tek başına fiyat yönü sinyali değildir.",
-      "risk": "Mevsimsel çekim beklenebilir; South Central stok artışı bölgesel ayrışmayı gösteriyor. Beş yıllık mevsimsel stok farkı, onaylı trend/carry/reel değer girdileri doğrulanmadı; normalleştirilmiş stok girdisi ve yatırım puanı hesaplanmadı.",
+      "thesis": "Haftalık çekimin 23 Bcf’den 55 Bcf’ye çıkması kış talebinin güçlendiğine işaret edebilir.",
+      "risk": "Stok beş yıllık tarihsel aralığın üzerinde. Mevsimsel çekim tek başına arz sıkışmasını göstermiyor.",
       "sources": [
         {
-          "name": "U.S. EIA · Weekly Working Gas in Underground Storage (10 Aralık 2026)",
+          "name": "U.S. EIA · Weekly Natural Gas Storage Report",
+          "url": "https://ir.eia.gov/ngs/ngs.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "U.S. EIA · Weekly Working Gas in Underground Storage",
           "url": "https://www.eia.gov/dnav/ng/NG_STOR_WKLY_S1_W.htm",
-          "date": "2026-12-10"
+          "date": "2026-12-17"
         }
       ]
     }
