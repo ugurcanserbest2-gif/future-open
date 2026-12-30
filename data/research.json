@@ -98,23 +98,23 @@
   },
   {
     "symbol": "NATGAS_US",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-30",
     "note": {
-      "as_of": "2026-12-11",
-      "headline": "ABD doğal gaz stokları haftalık 55 Bcf azaldı, beş yıllık ortalamanın %6,2 üzerinde",
+      "as_of": "2026-12-18",
+      "headline": "ABD doğal gazında çekim hızlandı, stok fazlası 227 Bcf’ye çıktı",
       "facts": {
-        "EIA tahmini · 48 bitişik eyalette çalışma gazı": "3.756 Bcf (milyar fit³)",
-        "4–11 Aralık net değişim": "−55 Bcf",
-        "Beş yıllık ortalama": "3.537 Bcf",
-        "Ortalamadan fark": "+219 Bcf (+%6,2)"
+        "EIA tahmini · bitişik 48 eyalette çalışma gazı": "3.655 Bcf (milyar fit³)",
+        "11–18 Aralık net değişim": "−101 Bcf",
+        "Beş yıllık ortalama": "3.428 Bcf",
+        "Ortalamadan fark": "+227 Bcf (önceki hafta +219 Bcf)"
       },
-      "thesis": "Haftalık çekimin 23 Bcf’den 55 Bcf’ye çıkması kış talebinin güçlendiğine işaret edebilir.",
-      "risk": "Stok beş yıllık tarihsel aralığın üzerinde. Mevsimsel çekim tek başına arz sıkışmasını göstermiyor.",
+      "thesis": "Haftalık net çekimin 55 Bcf’den 101 Bcf’ye yükselmesi kış talebinin güçlendiğine işaret edebilir.",
+      "risk": "Beş yıllık ortalama aynı dönemde 109 Bcf düştü. Stok fazlasının 8 Bcf artması arz sıkışması tezini zayıflatıyor.",
       "sources": [
         {
-          "name": "U.S. EIA · Weekly Natural Gas Storage Report",
+          "name": "U.S. Energy Information Administration · Weekly Natural Gas Storage Report",
           "url": "https://ir.eia.gov/ngs/ngs.html",
-          "date": "2026-12-17"
+          "date": "2026-12-23"
         },
         {
           "name": "U.S. EIA · Weekly Working Gas in Underground Storage",
