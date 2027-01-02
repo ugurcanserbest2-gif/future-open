@@ -2,6 +2,7 @@
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 import json
 import math
@@ -124,7 +125,8 @@ def run():
             print(symbol, rows[-1]["date"], len(rows), "observations")
         except Exception as exc:
             errors.append(symbol)
-            print(symbol, type(exc).__name__, "- last good data preserved")
+            failure = f"HTTP {exc.code}" if isinstance(exc, HTTPError) else type(exc).__name__
+            print(symbol, failure, "- last good data preserved")
     if responses != previous["responses"] or notes != previous.get("research", []):
         snapshot = {"schema":1, "kind":"RESEARCH_SNAPSHOT", "published_at":now,
                     "source":"Official EIA observations and primary-source research",
